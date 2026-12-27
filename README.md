@@ -1,4 +1,4 @@
-# SevernPay Ltd — ITGC, ISO/IEC 27001 & GRC Audit Portfolio
+# Example Co Ltd (Fictional) — ITGC, ISO/IEC 27001 & GRC Audit Portfolio
 
 Simulated UK fintech assurance portfolio built to demonstrate practical IT General Controls (ITGC) testing, ISO/IEC 27001 ISMS design, risk governance, and audit reporting.
 
