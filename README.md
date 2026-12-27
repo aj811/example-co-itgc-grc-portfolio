@@ -4,7 +4,7 @@ Simulated UK fintech assurance portfolio built to demonstrate practical IT Gener
 
 ## About This Portfolio
 - **Background:** 15 years in software QA and release assurance, paired with focused ITGC, ISO/IEC 27001, and GRC study and hands-on lab practice (2024–Present), MSc Cyber Security, and BTL1.
-- **Simulated Entity:** **SevernPay Ltd** (fictional mid-sized UK payment services firm based in Bristol). All systems, tickets, populations, risks, and findings in this repository are simulated for demonstration.
+- **Simulated Entity:** **Example Co Ltd** (fictional mid-sized UK payment services firm based in Bristol). All systems, tickets, populations, risks, and findings in this repository are simulated for demonstration.
 - **QA-to-Audit Lens:** Approaches audit walkthroughs like end-to-end test tracing, Information Produced by the Entity (IPE) checks like test-data validation, and findings like reproducible defect reports with root cause and re-test criteria.
 
 ## Engagement Workpaper Structure & Status
