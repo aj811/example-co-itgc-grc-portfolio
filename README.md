@@ -6,12 +6,21 @@ A simulated IT audit of a UK payment services company. It shows how I plan an au
 
 ## About me
 
-- **Background:** 15 years in software QA and release assurance, MSc Cyber Security and BTL1 (Blue Team Level 1).
-- **Current focus:** IT General Controls (ITGC), ISO/IEC 27001 and GRC (Governance, Risk and Compliance).
-- **How QA helps me in audit:**
-  - A walkthrough is like end-to-end test tracing.
-  - Checking IPE (Information Produced by the Entity) is like validating test data.
-  - A finding is like a defect report with a root cause and a re-test.
+## About me
+
+I have 15 years of experience in software testing and release assurance. I am now moving into IT audit and GRC (Governance, Risk and Compliance), building on control and compliance work I have already done.
+
+**Relevant experience**
+
+| Work I have done | How it helps in audit |
+| --- | --- |
+| **Process compliance (2015 to 2017):** reviewed project repositories and SDLC documents as part of a CMMI Level 5 process group, recorded deviations and reported them for corrective action | Reviewing evidence against a standard, writing findings and supporting corrective action |
+| **Salesforce access testing (2018 to 2022):** tested roles, profiles, permission sets and role hierarchies, including segregation of duties conflicts | Testing user access and segregation of duties |
+| **Approval and change testing (2018 to 2022):** tested approval workflows and validated changes to permissions and configuration | Understanding approval and change controls |
+
+**Qualifications:** MSc Cyber Security and BTL1 (Blue Team Level 1)
+
+**Why this portfolio?** My past work was in testing and process compliance, not in a formal audit role. I built this simulated audit to practise the full audit cycle, from scope to findings.
 
 ## The audit in brief
 
