@@ -6,8 +6,6 @@ A simulated IT audit of a UK payment services company. It shows how I plan an au
 
 ## About me
 
-## About me
-
 I have 15 years of experience in software testing and release assurance. I am now moving into IT audit and GRC (Governance, Risk and Compliance), building on control and compliance work I have already done.
 
 **Relevant experience**
